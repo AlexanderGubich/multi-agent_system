@@ -1,0 +1,31 @@
+# mas_project/requirements.txt
+
+# Core LangChain/LangGraph
+langchain
+langgraph
+langchain-openai # Provider for OpenAI models
+langchain_community # For some tools/loaders if needed later
+
+# LLM & API
+openai
+google-generativeai # Google SDK
+langchain-google-genai # LangChain integration for Google GenAI
+# Database
+sqlalchemy
+psycopg2-binary # PostgreSQL driver
+Faker       # For generating fake data
+
+# Data Analysis & Plotting
+pandas
+matplotlib
+seaborn
+tabulate # For pretty printing tables
+
+# Background tasks & Config
+python-dotenv
+
+# Telegram Notifications
+python-telegram-bot
+
+# Optional: For MessageGraph state (if we switch later)
+# pydantic > 2
